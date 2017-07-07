@@ -1,1 +1,13 @@
-Nnormalize
+* Normalize
+
+** 过滤
+    参考filter
+** 映射
+    参考normalize
+*** 字段名映射
+
+*** 字段值映射
+优先级
++ 映射字段值
++ 日志字段值
++ 默认字段值

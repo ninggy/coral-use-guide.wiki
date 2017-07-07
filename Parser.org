@@ -1,1 +1,38 @@
-Parser
+* Parser
+
+解析过程：
+1) 拆分：
+2) 过滤：
+3) 映射：
+
+** 拆分
+将原始日志按某种规则拆分成若干字段名和字段值。
+
+*** 正则
+**** pattern
+**** subPattern
+find
+*** GROK
+
+*** 分隔符
+**** pattern
+**** subPattern
+count
+
+*** 键值对
+**** pattern
+**** subPattern
+
+
+*** CEF
+
+*** XML
+
+*** JSON
+
+** 过滤
+    参考filter
+** 映射
+    参考normalize
+
+
